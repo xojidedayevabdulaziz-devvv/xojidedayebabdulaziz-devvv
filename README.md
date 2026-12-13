@@ -7,17 +7,11 @@ I am Abdulaziz Xojidedayev. I am a Senior Frontend Developer and OSCP+ certified
 I am always open to collaborating on innovative projects and security research. Find out more about me & feel free to connect with me here:
 
 <p align="left">
-  <a href="https://linkedin.com" target="_blank">
-    <img src="https://shields.io" alt="LinkedIn" />
-  </a>
-  <a href="https://facebook.com" target="_blank">
-    <img src="https://shields.io" alt="Facebook" />
-  </a>
-  <a href="https://instagram.com" target="_blank">
-    <img src="https://shields.io" alt="Instagram" />
-  </a>
   <a href="https://t.me" target="_blank">
     <img src="https://shields.io" alt="Telegram" />
+  </a>
+  <a href="mailto:xojidedayevabdulaziz2@gmail.com">
+    <img src="https://shields.io" alt="Gmail" />
   </a>
 </p>
 
@@ -48,6 +42,5 @@ I am always open to collaborating on innovative projects and security research. 
   <img src="https://shields.io" alt="Kali Linux" />
   <img src="https://shields.io" alt="Git" />
   <img src="https://shields.io" alt="Linux" />
-  <img src="https://shields.io" alt="JSON" />
   <img src="https://shields.io" alt="Figma" />
 </p>
